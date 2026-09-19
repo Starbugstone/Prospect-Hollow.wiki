@@ -17,7 +17,7 @@ The mine is the visible centerpiece of the era transition. Its permanent equipme
 | Era                                                    | Visual character                                                               | Building comparisons, including the mine | Stage images |
 | ------------------------------------------------------ | ------------------------------------------------------------------------------ | ---------------------------------------: | -----------: |
 | [Frontier Settlement · c. 1865–1880](https://github.com/Starbugstone/Prospect-Hollow/wiki/Era-frontier)  | Timber, pitched roofs, porches and simple machinery                            |                                       23 |           77 |
-| [River & Rail Boom · 1884](https://github.com/Starbugstone/Prospect-Hollow/wiki/Era-river-rail)          | Masonry fronts, cornices, clock towers, rail and steam                         |                                       31 |           91 |
+| [River & Rail Boom · 1884](https://github.com/Starbugstone/Prospect-Hollow/wiki/Era-river-rail)          | Masonry fronts, verandas, workshops, loading shelters, rail and steam          |                                       31 |           91 |
 | [Industrial / Electric Town · 1908](https://github.com/Starbugstone/Prospect-Hollow/wiki/Era-industrial) | Brick workshops, steelwork and electrical services                             |                                       36 |          106 |
 | [Post-war Rebuilding · 1920](https://github.com/Starbugstone/Prospect-Hollow/wiki/Era-post-war)          | First World War rebuilding, civic masonry and courtyard housing                |                                       40 |          118 |
 | [Motor Age · 1932](https://github.com/Starbugstone/Prospect-Hollow/wiki/Era-motor-age)                   | Cream walls, roadside canopies, garages, buses and gardens                     |                                       45 |          133 |
@@ -37,11 +37,11 @@ The regional, metropolitan and connected airport terminals remain distinct. Neig
 
 Workers arrive carrying supplies, scaffolding goes up, and the mine assembles in visible sections: foundations, winding frame, machinery, power/control house and finishing equipment. Workers hammer while construction progresses and leave before the scene ends. The completed model remains in the town.
 
-![Workers arriving at the mine](https://raw.githubusercontent.com/Starbugstone/Prospect-Hollow/6410cfa87be20dcd7f4eca2f7b145714667478e8/docs/images/mine-era-workers-2026-09.png)
+![Workers arriving at the mine](https://raw.githubusercontent.com/Starbugstone/Prospect-Hollow/c9c8976851c1cf0f1775e45cfa4fd974df1f97f2/docs/images/mine-era-workers-2026-09.png)
 
-![Mine assembly and construction workers](https://raw.githubusercontent.com/Starbugstone/Prospect-Hollow/6410cfa87be20dcd7f4eca2f7b145714667478e8/docs/images/mine-era-construction-2026-09.png)
+![Mine assembly and construction workers](https://raw.githubusercontent.com/Starbugstone/Prospect-Hollow/c9c8976851c1cf0f1775e45cfa4fd974df1f97f2/docs/images/mine-era-construction-2026-09.png)
 
-![Completed permanent mine upgrade](https://raw.githubusercontent.com/Starbugstone/Prospect-Hollow/6410cfa87be20dcd7f4eca2f7b145714667478e8/docs/images/mine-era-completed-2026-09.png)
+![Completed permanent mine upgrade](https://raw.githubusercontent.com/Starbugstone/Prospect-Hollow/c9c8976851c1cf0f1775e45cfa4fd974df1f97f2/docs/images/mine-era-completed-2026-09.png)
 
 | Era          | Permanent mine change                                              |
 | ------------ | ------------------------------------------------------------------ |
@@ -60,4 +60,4 @@ Skipping keeps the upgraded mine. Reduced motion displays the complete result wi
 
 Each era page contains a comparison for every available building and links to every individual stage PNG. Click a comparison to view it at full resolution. Captures use the production game meshes in a neutral review scene; scenery, moving traffic and temporary construction scaffolds are omitted so the upgrades are easy to compare. Buildings retain their real plot coordinates during rendering so docks and bridge approaches have the correct dimensions.
 
-The repository stores the originals under `docs/images/era-upgrades/`. The reproducible capture page is `scripts/era-art-review.html`; export instructions are in the [era architecture guide](https://github.com/Starbugstone/Prospect-Hollow/blob/6410cfa87be20dcd7f4eca2f7b145714667478e8/docs/era-architecture.md).
+The repository stores the originals under `docs/images/era-upgrades/`. The reproducible capture page is `scripts/era-art-review.html`; export instructions are in the [era architecture guide](https://github.com/Starbugstone/Prospect-Hollow/blob/c9c8976851c1cf0f1775e45cfa4fd974df1f97f2/docs/era-architecture.md).
